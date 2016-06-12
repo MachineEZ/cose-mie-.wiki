@@ -1,2 +1,1 @@
-
-[notice][centre][url=https://osu.ppy.sh/u/Friggy-Chan][img]http://puu.sh/poRKx/3049f92679.jpg[/img][/url][url=https://osu.ppy.sh/u/Machine][img]http://puu.sh/poRKx/3049f92679.jpg[/img][/url][/centre][/notice]
+ok tolto
